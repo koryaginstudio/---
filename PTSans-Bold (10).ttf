@@ -1,0 +1,27 @@
+# Website UI kit — itsperm.ru
+
+A pixel-tuned recreation of the public marketing site of ИТ-сервис. The live site runs on Tilda; this kit is a clean React/HTML rebuild against `colors_and_type.css`.
+
+## Files
+
+- `index.html` — hosts the homepage. Open this in a browser.
+- `Header.jsx` — top nav (sticky, transparent → white on scroll).
+- `Hero.jsx` — company name + tagline section.
+- `ServiceCard.jsx` — one service tile with icon, title, description, link.
+- `ServiceGrid.jsx` — 5-up grid of `ServiceCard`s for the «Услуги» section.
+- `Licenses.jsx` — bulleted list of regulator licenses (ФСБ, ФСТЭК, Роскомнадзор).
+- `Documents.jsx` — downloadable PDF tile (СОУТ).
+- `ContactForm.jsx` — call-back form with name/phone/email fields.
+- `Footer.jsx` — full-bleed navy footer with legal identifiers.
+
+## Conventions
+
+- Components are presentation-only. State (form values, scroll lock) is local; nothing hits a backend.
+- Each component exports to `window` so other Babel scripts can compose them. Imports use plain `<script type="text/babel" src>`.
+- Style objects are **per-component** (`headerStyles`, `heroStyles`, …) — never a generic `styles` constant. Pinned React 18.3.1 + Babel standalone 7.29.0.
+- Iconography: SVG icons live in `../../assets/icons/` (service category icons) or are inline Lucide-style for nav affordances.
+
+## What's not covered
+
+- The robotics microsite (`/robots`, `/promobot`, `/robo-c`) — same visuals, separate scope.
+- An internal Service Desk admin UI — primitives exist in `preview/components-*.html` but no full screen is built.

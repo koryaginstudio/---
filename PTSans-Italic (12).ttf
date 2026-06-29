@@ -1,0 +1,68 @@
+// ServiceGrid — 3-col grid for the «Услуги» section.
+const ServiceGrid = () => {
+  const services = [
+    {
+      icon: 'service-desk',
+      title: 'Услуги Service Desk',
+      desc: 'Комплекс услуг по&nbsp;исполнению функций службы поддержки пользователей информационных систем и&nbsp;ИТ-сервисов, включая 1-ю линию поддержки.',
+    },
+    {
+      icon: 'users',
+      title: 'Поддержка пользователей ИС и ИТ-сервисов',
+      desc: 'Оперативная консультационно-методическая поддержка пользователей государственных и&nbsp;корпоративных ИС в&nbsp;соответствии с&nbsp;оговоренным уровнем сервиса.',
+    },
+    {
+      icon: 'server',
+      title: 'Техническая поддержка ЦОД и ИТ-инфраструктуры',
+      desc: 'Обеспечение штатного функционирования серверного и&nbsp;телекоммуникационного оборудования, инженерной инфраструктуры, среды виртуализации.',
+    },
+    {
+      icon: 'network',
+      title: 'Проектирование и ввод в эксплуатацию ИТ-инфраструктуры',
+      desc: 'Полный цикл: проектирование, комплектация, монтаж и&nbsp;ввод в&nbsp;эксплуатацию ИТ-инфраструктуры любой сложности.',
+    },
+    {
+      icon: 'clipboard',
+      title: 'Аутсорсинг бухгалтерии и кадрового делопроизводства',
+      desc: 'Передача функций бухгалтерского и&nbsp;кадрового учёта на&nbsp;аутсорсинг с&nbsp;соблюдением требований российского законодательства.',
+    },
+  ];
+
+  return (
+    <section id="uslugi" style={{ padding: '96px 32px', background: 'var(--paper)' }}>
+      <div style={{ maxWidth: 'var(--container)', margin: '0 auto' }}>
+        <div style={{ marginBottom: 48, display: 'flex', alignItems: 'end', justifyContent: 'space-between', gap: 24 }}>
+          <div>
+            <div className="overline" style={{
+              fontFamily: 'PT Sans, sans-serif', fontSize: 13, fontWeight: 700,
+              letterSpacing: '0.1em', textTransform: 'uppercase',
+              color: 'var(--brand-700)', marginBottom: 12,
+            }}>
+              что мы делаем
+            </div>
+            <h2 style={{
+              fontFamily: 'PT Sans, sans-serif', fontWeight: 700,
+              fontSize: 48, lineHeight: 1.08, letterSpacing: '-0.018em',
+              color: 'var(--secondary-900)', margin: 0,
+            }}>
+              Услуги
+            </h2>
+          </div>
+          <p style={{
+            fontFamily: 'Golos Text, sans-serif', fontSize: 16, lineHeight: 1.55, fontWeight: 400,
+            color: 'var(--ink-600)', margin: 0, maxWidth: 380, textWrap: 'pretty',
+          }}>
+            Полный цикл ИТ-обеспечения — от&nbsp;проектирования инфраструктуры до&nbsp;круглосуточной поддержки пользователей.
+          </p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 20 }}>
+          {services.map((s, i) => (
+            <ServiceCard key={i} {...s} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+window.ServiceGrid = ServiceGrid;

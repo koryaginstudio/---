@@ -1,0 +1,110 @@
+// Licenses + Documents — two side-by-side panels in a credibility band.
+const Licenses = () => {
+  const items = [
+    {
+      title: 'Лицензия в области шифрования и криптографических средств',
+      body: 'Управление Федеральной службы безопасности РФ по&nbsp;Пермскому краю',
+    },
+    {
+      title: 'Лицензия на деятельность по технической защите конфиденциальной информации',
+      body: 'Федеральная служба по&nbsp;техническому и&nbsp;экспортному контролю',
+    },
+    {
+      title: 'Лицензия на оказание услуг связи по предоставлению каналов связи',
+      body: 'Федеральная служба по&nbsp;надзору в&nbsp;сфере связи, информационных технологий и&nbsp;массовых коммуникаций',
+    },
+  ];
+  return (
+    <div>
+      <h3 style={{
+        fontFamily: 'PT Sans, sans-serif', fontSize: 24, fontWeight: 700,
+        color: 'var(--secondary-900)', margin: 0, marginBottom: 24,
+      }}>
+        Лицензии и сертификаты
+      </h3>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+        {items.map((it, i) => (
+          <div key={i} style={{
+            display: 'flex', gap: 16,
+            padding: 20,
+            background: 'var(--paper)',
+            border: '1px solid var(--ink-200)', borderRadius: 8,
+          }}>
+      <div style={{
+        flexShrink: 0, width: 40, height: 40, borderRadius: 6,
+        background: 'var(--brand-100)', color: 'var(--brand-700)',
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+      }}>
+        <img src="../../assets/icons/shield-check.svg" alt="" width="22" height="22"
+          style={{ filter: 'invert(28%) sepia(64%) saturate(686%) hue-rotate(186deg) brightness(95%)' }} />
+      </div>
+            <div>
+              <div style={{
+                fontFamily: 'PT Sans, sans-serif', fontSize: 15, fontWeight: 700,
+                lineHeight: 1.35, color: 'var(--secondary-900)', marginBottom: 4,
+              }} dangerouslySetInnerHTML={{ __html: it.title }} />
+              <div style={{
+                fontFamily: 'PT Sans, sans-serif', fontSize: 13, lineHeight: 1.45,
+                color: 'var(--ink-500)',
+              }} dangerouslySetInnerHTML={{ __html: it.body }} />
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+const Documents = () => (
+  <div>
+    <h3 style={{
+      fontFamily: 'PT Sans, sans-serif', fontSize: 24, fontWeight: 700,
+      color: 'var(--secondary-900)', margin: 0, marginBottom: 24,
+    }}>
+      Документы
+    </h3>
+    <a href="#" style={{
+      display: 'flex', alignItems: 'center', gap: 16,
+      padding: 20,
+      background: 'var(--paper)',
+      border: '1px solid var(--ink-200)', borderRadius: 8,
+      textDecoration: 'none',
+    }}>
+      <div style={{
+        flexShrink: 0, width: 40, height: 40, borderRadius: 6,
+        background: 'var(--brand-100)', color: 'var(--brand-700)',
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+      }}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+          <line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/>
+        </svg>
+      </div>
+      <div style={{ flex: 1 }}>
+        <div style={{ fontFamily: 'PT Sans, sans-serif', fontSize: 15, fontWeight: 700, lineHeight: 1.35, color: 'var(--secondary-900)' }}>
+          Сводная ведомость СОУТ
+        </div>
+        <div style={{ fontFamily: 'PT Sans, sans-serif', fontSize: 13, color: 'var(--ink-500)', marginTop: 4 }}>
+          Результаты специальной оценки условий труда · PDF
+        </div>
+      </div>
+      <span style={{
+        fontFamily: 'PT Sans, sans-serif', fontSize: 13, fontWeight: 700,
+        color: 'var(--brand-700)', flexShrink: 0,
+      }}>Скачать ↓</span>
+    </a>
+  </div>
+);
+
+const CredibilityBand = () => (
+  <section style={{ background: 'var(--brand-050)', padding: '96px 32px' }}>
+    <div style={{ maxWidth: 'var(--container)', margin: '0 auto', display: 'grid', gridTemplateColumns: '1.6fr 1fr', gap: 48 }}>
+      <Licenses />
+      <Documents />
+    </div>
+  </section>
+);
+
+window.Licenses = Licenses;
+window.Documents = Documents;
+window.CredibilityBand = CredibilityBand;

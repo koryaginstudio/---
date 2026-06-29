@@ -1,0 +1,35 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Buttons</title>
+<link rel="stylesheet" href="_card.css">
+<style>
+  .btn { font-family:'PT Sans', sans-serif; font-weight:700; font-size:15px; line-height:1; padding:12px 20px; border-radius:6px; border:1px solid transparent; cursor:pointer; transition:all 120ms cubic-bezier(.2,0,.2,1); display:inline-flex; align-items:center; gap:8px; }
+  .btn-primary { background:#3377CC; color:#fff; }
+  .btn-primary:hover { background:#2A66B6; }
+  .btn-primary:active { background:#1F5BA8; }
+  .btn-secondary { background:#fff; color:#1F5BA8; border-color:#CFE0F4; }
+  .btn-secondary:hover { background:#EAF1FB; border-color:#9BBEEA; color:#134385; }
+  .btn-ghost { background:transparent; color:#2C3645; }
+  .btn-ghost:hover { background:#EEF1F5; }
+  .btn-link { background:transparent; color:#1F5BA8; padding:6px 0; border-radius:0; }
+  .btn-link:hover { color:#134385; text-decoration:underline; text-underline-offset:3px; }
+  .btn-sm { font-size:13px; padding:8px 14px; }
+  .btn-lg { font-size:17px; padding:16px 28px; }
+  .disabled { background:#EEF1F5; color:#95A0B3; border-color:transparent; pointer-events:none; }
+  .row { gap:12px; }
+</style></head>
+<body>
+<div class="label" style="margin-bottom:14px">Buttons · primary, secondary, ghost, link</div>
+<div class="row" style="margin-bottom:14px">
+  <button class="btn btn-primary">Оставить заявку</button>
+  <button class="btn btn-secondary">Подробнее</button>
+  <button class="btn btn-ghost">Отмена</button>
+  <a class="btn btn-link" href="#">Узнать больше →</a>
+</div>
+<div class="row" style="margin-bottom:14px;align-items:center">
+  <button class="btn btn-primary btn-sm">SM</button>
+  <button class="btn btn-primary">Base</button>
+  <button class="btn btn-primary btn-lg">Large</button>
+  <button class="btn btn-primary disabled">Disabled</button>
+</div>
+<div class="mono" style="color:var(--ink-500)">Radius 6&nbsp;px · 120&nbsp;ms ease-out · никаких теней по умолчанию</div>
+</body></html>

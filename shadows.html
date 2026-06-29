@@ -1,0 +1,25 @@
+<!-- @dsCard group="Colors" -->
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Gradient usage</title>
+<link rel="stylesheet" href="_card.css">
+<style>
+  .demo { padding:24px; border-radius:12px; color:#fff; display:flex; flex-direction:column; gap:6px; min-height:96px; justify-content:flex-end; }
+  .demo .t { font-family:'PT Sans'; font-weight:700; font-size:20px; }
+  .demo .s { font-family:'Golos Text'; font-size:13px; opacity:0.85; }
+</style></head>
+<body>
+<div class="label" style="margin-bottom:12px">Brand gradient · применение</div>
+<div style="display:grid;grid-template-columns:2fr 1fr;gap:10px">
+  <div class="demo" style="background:linear-gradient(135deg,#1F5BA8 0%,#5A92D8 100%)">
+    <div class="t">Гарантируем работоспособность 24/7</div>
+    <div class="s">Hero / CTA-полоса — 135° от brand-700 к brand-400</div>
+  </div>
+  <div class="demo" style="background:linear-gradient(135deg,#3377CC 0%,#6EA4DE 100%)">
+    <div class="t">98%</div>
+    <div class="s">Stat-плита · soft</div>
+  </div>
+</div>
+<div class="mono" style="margin-top:14px;color:var(--ink-500)">
+  <b style="color:var(--ink-700)">✓ Да</b> — крупные плиты, hero-блоки, статистические карточки.<br>
+  <b style="color:var(--ink-700)">× Нет</b> — кнопки, чипы, иконки, текст. Кнопки только solid brand-500.
+</div>
+</body></html>

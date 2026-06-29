@@ -1,0 +1,82 @@
+// Hero — company name as display headline, tagline as lead, two CTAs.
+// Right side: brand gradient panel with key facts.
+const Hero = () => (
+  <section style={{
+    padding: '96px 32px 80px',
+    background: 'linear-gradient(180deg, #F5F8FD 0%, #FFFFFF 100%)',
+  }}>
+    <div style={{ maxWidth: 'var(--container)', margin: '0 auto', display: 'grid', gridTemplateColumns: '1.2fr 1fr', gap: 64, alignItems: 'center' }}>
+      <div>
+        <div style={{
+          display: 'inline-flex', alignItems: 'center', gap: 8,
+          padding: '6px 12px', borderRadius: 999,
+          background: 'var(--brand-100)', color: 'var(--brand-800)',
+          fontFamily: 'Golos Text, sans-serif', fontSize: 13, fontWeight: 600, letterSpacing: '0.02em',
+          marginBottom: 24,
+        }}>
+          <span style={{ width: 6, height: 6, borderRadius: 99, background: 'var(--brand-500)' }} />
+          В отрасли с 2003 года
+        </div>
+        <h1 style={{
+          fontFamily: 'PT Sans, sans-serif', fontWeight: 700,
+          fontSize: 64, lineHeight: 1.05, letterSpacing: '-0.02em',
+          color: 'var(--secondary-900)', margin: 0, marginBottom: 20,
+          textWrap: 'balance',
+        }}>
+          ООО&nbsp;«ИТ-сервис»
+        </h1>
+        <p style={{
+          fontFamily: 'Golos Text, sans-serif', fontSize: 20, lineHeight: 1.5, fontWeight: 400,
+          color: 'var(--ink-600)', margin: 0, marginBottom: 36, maxWidth: 540,
+        }}>
+          Услуги в&nbsp;ИТ: проектирование, поддержка и&nbsp;сопровождение, ITSM, аутсорсинг и&nbsp;консультирование.
+        </p>
+        <div style={{ display: 'flex', gap: 12 }}>
+          <a href="#uslugi" style={{
+            fontFamily: 'PT Sans, sans-serif', fontWeight: 700, fontSize: 15,
+            color: '#fff', background: 'var(--brand-500)',
+            padding: '14px 24px', borderRadius: 6, textDecoration: 'none',
+          }}>Перейти к услугам</a>
+          <a href="#contacts" style={{
+            fontFamily: 'PT Sans, sans-serif', fontWeight: 700, fontSize: 15,
+            color: 'var(--brand-700)', background: 'var(--paper)',
+            border: '1px solid var(--brand-200)',
+            padding: '13px 24px', borderRadius: 6, textDecoration: 'none',
+          }}>Связаться</a>
+        </div>
+      </div>
+      <div style={{ position: 'relative' }}>
+        <div style={{
+          background: 'linear-gradient(135deg, #1F5BA8 0%, #5A92D8 100%)',
+          borderRadius: 16,
+          padding: 36, color: '#fff',
+          boxShadow: '0 18px 40px rgba(15,22,35,0.10), 0 6px 12px rgba(15,22,35,0.05)',
+        }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 28 }}>
+            <img src="../../assets/logo-mark-dark.svg" alt="" width="48" height="48" style={{ display: 'block' }} />
+            <span style={{ fontFamily: 'PT Sans, sans-serif', fontSize: 12, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', opacity: 0.85 }}>
+              О КОМПАНИИ
+            </span>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+            {[
+              ['22+', 'года в&nbsp;отрасли'],
+              ['3', 'лицензии регуляторов'],
+              ['B2G', 'и&nbsp;корпоративные'],
+              ['24/7', 'Service Desk'],
+            ].map(([num, label], i) => (
+              <div key={i}>
+                <div style={{ fontFamily: 'PT Sans, sans-serif', fontWeight: 700, fontSize: 40, lineHeight: 1, marginBottom: 6 }}>
+                  {num}
+                </div>
+                <div style={{ fontFamily: 'Golos Text, sans-serif', fontSize: 13, lineHeight: 1.4, opacity: 0.9 }} dangerouslySetInnerHTML={{ __html: label }} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
+window.Hero = Hero;

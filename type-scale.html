@@ -1,0 +1,26 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Tags & status</title>
+<link rel="stylesheet" href="_card.css">
+<style>
+  .tag { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; font-family:'PT Sans'; font-size:12px; font-weight:700; line-height:1.4; letter-spacing:0.02em; }
+  .tag .dot { width:6px; height:6px; border-radius:99px; }
+  .chip { display:inline-flex; padding:6px 12px; border-radius:6px; background:#EAF1FB; color:#1F5BA8; border:1px solid #CFE0F4; font-family:'PT Sans'; font-size:13px; font-weight:700; }
+</style></head>
+<body>
+<div class="label" style="margin-bottom:12px">Status badges · pill, для состояний SLA / лицензий</div>
+<div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:18px">
+  <span class="tag" style="background:#E2F2EA;color:#1B6240"><span class="dot" style="background:#2F9461"></span>Активна</span>
+  <span class="tag" style="background:#EAF1FB;color:#1F5BA8"><span class="dot" style="background:#3377CC"></span>В работе</span>
+  <span class="tag" style="background:#FAEFD7;color:#7C520A"><span class="dot" style="background:#C48218"></span>Ожидает</span>
+  <span class="tag" style="background:#FAE3E3;color:#7A1F1F"><span class="dot" style="background:#C73D3D"></span>Просрочена</span>
+  <span class="tag" style="background:#EEF1F5;color:#4A5567"><span class="dot" style="background:#6B7588"></span>Закрыта</span>
+</div>
+<div class="label" style="margin-bottom:10px">Chips · радиус 6, для категорий и фильтров</div>
+<div class="row" style="flex-wrap:wrap;gap:8px">
+  <span class="chip">Service Desk</span>
+  <span class="chip">ITSM</span>
+  <span class="chip">ЦОД</span>
+  <span class="chip">Аутсорсинг</span>
+  <span class="chip" style="background:#3377CC;color:#fff;border-color:#3377CC">Все услуги</span>
+</div>
+</body></html>

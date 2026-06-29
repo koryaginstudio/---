@@ -1,0 +1,51 @@
+// Footer — full-bleed dark secondary gray (per Figma "Secondary + Text").
+const Footer = () => (
+  <footer style={{ background: 'var(--secondary-700)', color: '#D6D6D6', padding: '64px 32px 32px' }}>
+    <div style={{ maxWidth: 'var(--container)', margin: '0 auto' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr 1fr', gap: 40, marginBottom: 48 }}>
+        <div>
+          <div style={{ marginBottom: 18 }}>
+            <img src="../../assets/logo-on-dark.svg" alt="ИТ-сервис" height="32" style={{ display: 'block' }} />
+          </div>
+          <p style={{ fontFamily: 'Golos Text, sans-serif', fontSize: 14, lineHeight: 1.55, color: '#BFBFBF', margin: 0, maxWidth: 280 }}>
+            Услуги в&nbsp;ИТ: проектирование, поддержка и&nbsp;сопровождение, ITSM, аутсорсинг и&nbsp;консультирование.
+          </p>
+        </div>
+        <FooterCol title="Услуги" links={['Service Desk', 'Поддержка пользователей', 'Поддержка ЦОД', 'Проектирование', 'Аутсорсинг']} />
+        <FooterCol title="Компания" links={['О компании', 'Лицензии', 'Документы', 'Контакты']} />
+        <FooterCol title="Роботы" links={['Промобот', 'Робот-диагност', 'Стоматологический', 'Сканер']} />
+      </div>
+
+      <div style={{ borderTop: '1px solid rgba(255,255,255,0.12)', paddingTop: 24, fontFamily: 'Golos Text, sans-serif', fontSize: 12, color: '#BFBFBF', lineHeight: 1.7, fontVariantNumeric: 'tabular-nums' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 28px', marginBottom: 6 }}>
+          <span><b style={{ color: '#fff' }}>ООО «ИТ-сервис»</b></span>
+          <span><b style={{ color: '#fff' }}>ОГРН:</b>&nbsp;1&nbsp;035&nbsp;900&nbsp;526&nbsp;078</span>
+          <span><b style={{ color: '#fff' }}>ИНН:</b>&nbsp;5&nbsp;904&nbsp;105&nbsp;422</span>
+          <span><b style={{ color: '#fff' }}>КПП:</b>&nbsp;590&nbsp;401&nbsp;001</span>
+          <span><b style={{ color: '#fff' }}>ОКАТО:</b>&nbsp;57&nbsp;401&nbsp;380&nbsp;000</span>
+          <span><b style={{ color: '#fff' }}>ОКПО:</b>&nbsp;70&nbsp;860&nbsp;193</span>
+          <span><b style={{ color: '#fff' }}>Регистрация:</b>&nbsp;25.11.2003</span>
+        </div>
+        <div style={{ marginTop: 12, opacity: 0.7 }}>© 2026 ООО «ИТ-сервис». Все права защищены.</div>
+      </div>
+    </div>
+  </footer>
+);
+
+const FooterCol = ({ title, links }) => (
+  <div>
+    <div style={{ fontFamily: 'PT Sans, sans-serif', fontSize: 13, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#fff', marginBottom: 14 }}>
+      {title}
+    </div>
+    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8 }}>
+      {links.map((l, i) => (
+        <li key={i}>
+          <a href="#" style={{ fontFamily: 'Golos Text, sans-serif', fontSize: 14, color: '#BFBFBF', textDecoration: 'none' }}>{l}</a>
+        </li>
+      ))}
+    </ul>
+  </div>
+);
+
+window.Footer = Footer;
+window.FooterCol = FooterCol;
